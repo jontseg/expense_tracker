@@ -10,18 +10,19 @@ function ExpenseList({ expenses, onDelete }: ExpenseListProps) {
 
   const totalExpenses = expenses.reduce((acc, cur) => acc + cur.amount,  0);
   return (
-    <>
+    <div className={classes.container}>
+      <h2 className={classes.title}>Expenses</h2>
       {expenses.length > 0 && (
-        <ul>
+        <ul className={classes.list}>
           {expenses.map((expense) => (
             <ExpenseItem key={expense.id} expense={expense} onDelete={onDelete}/>
           ))}
-          <p>Total: ${totalExpenses}</p>
+          <p className={classes.total}>Total: ${totalExpenses}</p>
         </ul>
       )}
-      {expenses.length == 0 && <p>No Expenses Yet...</p>}
+      {expenses.length == 0 && <p className={classes.empty}>No Expenses Yet...</p>}
 
-    </>
+    </div>
   );
 }
 

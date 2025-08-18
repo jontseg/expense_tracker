@@ -1,0 +1,42 @@
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #ddd
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.description {
+  flex: 1;
+  text-align: left;
+}
+
+.amount {
+  color: var(--income-green);
+  font-weight: bold;
+  margin: 0 10px;
+}
+
+.date {
+  color: #666;
+  font-size: 14px;
+  margin: 0 10px;
+}
+
+.deleteBtn {
+  background: var(--income-green);
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.deleteBtn:hover {
+  background: #c0392b;
+}

@@ -9,11 +9,11 @@ interface IncomeItemProps {
 }
 function IncomeItem({income, onDelete}: IncomeItemProps) {
   return (
-    <div>
-      <p>{income.description}</p>
-      <p>${income.amount}</p>
-      <p>{formatDate(income.date)}</p>
-      <button onClick={() => onDelete(income.id, "incomes")}>Delete</button>
+    <div className={classes.item}>
+      <p className={classes.description}>{income.description}</p>
+      <p className={classes.amount}>${income.amount}</p>
+      <p className={classes.date}>{formatDate(income.date)}</p>
+      <button className={classes.deleteBtn} onClick={() => onDelete(income.id, "incomes")}>Delete</button>
     </div>
   )
 }
