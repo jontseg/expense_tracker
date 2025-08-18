@@ -1,8 +1,15 @@
-import React from 'react'
+import classes from './Header.module.css';
 
-function Header() {
+
+interface HeaderProps {
+  balance: number;
+}
+
+function Header({balance}: HeaderProps) {
   return (
-    <div>Header</div>
+    <header className={classes.header}>
+      <h1 className={classes.title}>Balance: ${balance}</h1>
+    </header>
   )
 }
 
